@@ -7,7 +7,7 @@
   --line: #dfe1db;
   --gold: #c4a343;
   --gold-light: #dfc66e;
-  --font: "IBM Plex Sans Arabic", sans-serif;
+  --font: "Tajawal", sans-serif;
   --latin: "Manrope", sans-serif;
   --container: 1240px;
   --ease: cubic-bezier(0.22, 0.68, 0, 1);
@@ -24,7 +24,7 @@ body {
   background: var(--paper);
   color: var(--ink);
   font-family: var(--font);
-  font-size: 15px;
+  font-size: 17px;
   line-height: 1.8;
   -webkit-font-smoothing: antialiased;
 }
@@ -46,7 +46,7 @@ select {
   height: 38px;
   background: #171d1e;
   color: #c5ccca;
-  font-size: 11px;
+  font-size: 12px;
   letter-spacing: 0.01em;
 }
 .topline-inner {
@@ -109,12 +109,12 @@ select {
   line-height: 1.35;
 }
 .brand-copy strong {
-  font-size: 17px;
+  font-size: 19px;
   font-weight: 700;
   letter-spacing: -0.04em;
 }
 .brand-copy small {
-  font-size: 10px;
+  font-size: 11px;
   color: #7c8380;
   letter-spacing: 0.02em;
 }
@@ -122,7 +122,7 @@ select {
   display: flex;
   align-items: center;
   gap: 34px;
-  font-size: 13px;
+  font-size: 14px;
   color: #3a4240;
 }
 .main-nav > a:not(.nav-cta) {
@@ -138,11 +138,11 @@ select {
   padding: 12px 17px;
   background: var(--ink);
   color: white !important;
-  font-size: 12px;
+  font-size: 13px;
 }
 .nav-cta span {
   color: var(--gold-light);
-  font: 14px var(--latin);
+  font: 15px var(--latin);
 }
 .menu-toggle {
   display: none;
@@ -201,7 +201,7 @@ select {
   display: flex;
   align-items: center;
   gap: 10px;
-  font-size: 11px;
+  font-size: 12px;
   letter-spacing: 0.08em;
   color: #929994;
 }
@@ -214,7 +214,7 @@ select {
   color: #e3d6ae;
 }
 .hero h1 {
-  font-size: clamp(46px, 6vw, 78px);
+  font-size: clamp(51px, 6.6vw, 86px);
   font-weight: 600;
   line-height: 1.25;
   letter-spacing: -0.05em;
@@ -230,7 +230,7 @@ select {
   color: var(--gold-light);
 }
 .hero-lead {
-  font-size: 15px;
+  font-size: 17px;
   line-height: 2;
   max-width: 490px;
   color: #c8ceca;
@@ -250,7 +250,7 @@ select {
   gap: 28px;
   padding: 0 22px;
   border: 1px solid transparent;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 600;
   transition:
     transform 0.25s var(--ease),
@@ -269,14 +269,14 @@ select {
 }
 .button-gold > span,
 .button-outline > span {
-  font: 15px var(--latin);
+  font: 17px var(--latin);
 }
 .hero-link {
   display: flex;
   align-items: center;
   gap: 10px;
   color: #e3e5e1;
-  font-size: 12px;
+  font-size: 13px;
 }
 .play-icon {
   width: 26px;
@@ -285,7 +285,7 @@ select {
   border-radius: 50%;
   display: grid;
   place-items: center;
-  font: 12px var(--latin);
+  font: 13px var(--latin);
 }
 .hero-caption {
   position: absolute;
@@ -295,7 +295,7 @@ select {
   align-items: center;
   gap: 11px;
   color: #b7bfbb;
-  font-size: 10px;
+  font-size: 11px;
 }
 .caption-rule {
   width: 35px;
@@ -310,7 +310,7 @@ select {
   align-items: center;
   gap: 9px;
   color: #a6afaa;
-  font: 10px var(--latin);
+  font: 11px var(--latin);
   direction: ltr;
 }
 .hero-index span:first-child {
@@ -333,18 +333,18 @@ select {
   gap: 20px;
 }
 .principles-inner p {
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 600;
   margin: 0;
 }
 .principles-inner > div {
-  font-size: 11px;
+  font-size: 12px;
   display: flex;
   align-items: center;
   gap: 10px;
 }
 .principles-inner > div span {
-  font: 10px var(--latin);
+  font: 11px var(--latin);
   opacity: 0.58;
 }
 .section-pad {
@@ -364,11 +364,11 @@ select {
   align-items: center;
   gap: 10px;
   color: #818783;
-  font-size: 10px;
+  font-size: 11px;
   white-space: nowrap;
 }
 .section-kicker > span:first-child {
-  font: 10px var(--latin);
+  font: 11px var(--latin);
   color: #aa8d40;
 }
 .kicker-line {
@@ -384,7 +384,7 @@ select {
 .section-heading h2,
 .quality h2,
 .contact h2 {
-  font-size: clamp(39px, 4.6vw, 60px);
+  font-size: clamp(43px, 5.1vw, 66px);
   font-weight: 600;
   line-height: 1.38;
   letter-spacing: -0.05em;
@@ -399,7 +399,7 @@ select {
 }
 .about-copy p {
   color: #656d69;
-  font-size: 14px;
+  font-size: 15px;
   line-height: 2.1;
   margin: 0 0 17px;
 }
@@ -410,12 +410,12 @@ select {
   margin-top: 14px;
   padding-bottom: 6px;
   border-bottom: 1px solid #beb9a8;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: 600;
 }
 .text-link span {
   color: #a88e43;
-  font: 14px var(--latin);
+  font: 15px var(--latin);
 }
 .about-foot {
   border-top: 1px solid var(--line);
@@ -424,7 +424,7 @@ select {
   display: flex;
   align-items: center;
   gap: 13px;
-  font-size: 11px;
+  font-size: 12px;
   color: #68706d;
 }
 .gold-square {
@@ -456,7 +456,7 @@ select {
 .section-heading > p {
   max-width: 340px;
   color: #67706c;
-  font-size: 13px;
+  font-size: 14px;
   line-height: 2;
   margin: 0 0 9px;
 }
@@ -479,7 +479,7 @@ select {
   padding-inline: 15px;
 }
 .service-no {
-  font: 11px var(--latin);
+  font: 12px var(--latin);
   color: #a5935e;
   align-self: start;
   padding-top: 30px;
@@ -502,17 +502,17 @@ select {
   stroke-linejoin: round;
 }
 .service-card h3 {
-  font-size: 18px;
+  font-size: 20px;
   font-weight: 600;
   margin: 0 0 5px;
 }
 .service-card p {
-  font-size: 12px;
+  font-size: 13px;
   color: #707772;
   margin: 0;
 }
 .service-arrow {
-  font: 17px var(--latin);
+  font: 19px var(--latin);
   color: #a88d41;
   transition: transform 0.2s;
 }
@@ -524,7 +524,7 @@ select {
   align-items: center;
   gap: 10px;
   color: #7c827d;
-  font-size: 11px;
+  font-size: 12px;
   margin-top: 21px;
 }
 .projects {
@@ -576,7 +576,7 @@ select {
   bottom: 17px;
   right: 17px;
   color: white;
-  font-size: 10px;
+  font-size: 11px;
 }
 .project-meta {
   display: flex;
@@ -587,12 +587,12 @@ select {
   padding-bottom: 15px;
 }
 .project-meta > div > span {
-  font: 9px var(--latin);
+  font: 10px var(--latin);
   letter-spacing: 0.06em;
   color: #9a8957;
 }
 .project-meta h3 {
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 500;
   margin: 4px 0 0;
 }
@@ -603,12 +603,12 @@ select {
   place-items: center;
   border: 1px solid #d3d3cc;
   color: #9f8844;
-  font: 14px var(--latin);
+  font: 15px var(--latin);
 }
 .project-disclaimer {
   margin: 20px 0 0;
   color: #878c88;
-  font-size: 10px;
+  font-size: 11px;
 }
 .quality {
   background: #151c1d;
@@ -637,13 +637,13 @@ select {
   color: #c5c9c3;
 }
 .quality h2 {
-  font-size: clamp(40px, 4.3vw, 57px);
+  font-size: clamp(44px, 4.7vw, 63px);
   margin: 15px 0 15px;
 }
 .quality-copy > p {
   max-width: 400px;
   color: #aab2ad;
-  font-size: 13px;
+  font-size: 14px;
   line-height: 2.1;
   margin-bottom: 26px;
 }
@@ -669,25 +669,25 @@ select {
   border-top: 1px solid #38403e;
 }
 .quality-points article > span:first-child {
-  font: 11px var(--latin);
+  font: 12px var(--latin);
   color: var(--gold-light);
   align-self: start;
   padding-top: 28px;
 }
 .quality-points h3 {
-  font-size: 15px;
+  font-size: 17px;
   font-weight: 500;
   margin: 0 0 4px;
 }
 .quality-points p {
-  font-size: 11px;
+  font-size: 12px;
   color: #a0aaa4;
   margin: 0;
   line-height: 1.8;
 }
 .quality-check {
   color: #c5a647;
-  font-size: 14px;
+  font-size: 15px;
 }
 .quality-orbit {
   position: absolute;
@@ -720,14 +720,14 @@ select {
   margin-top: 40px;
 }
 .contact h2 {
-  font-size: clamp(43px, 4.6vw, 60px);
+  font-size: clamp(47px, 5.1vw, 66px);
   margin: 17px 0 14px;
 }
 .contact h2 em {
   color: #ad9141;
 }
 .contact-copy > p {
-  font-size: 13px;
+  font-size: 14px;
   color: #68716c;
   line-height: 2.1;
   max-width: 400px;
@@ -769,7 +769,7 @@ select {
   place-items: center;
   border: 1px solid #c9c9c1;
   color: #a58b43;
-  font-size: 15px;
+  font-size: 17px;
 }
 .contact-method-copy {
   display: flex;
@@ -779,24 +779,24 @@ select {
 }
 .contact-method-copy small {
   color: #7d8580;
-  font-size: 9px;
+  font-size: 10px;
 }
 .contact-method-copy strong {
   overflow-wrap: anywhere;
   color: #252c2a;
-  font: 600 12px var(--latin);
+  font: 600 13px var(--latin);
 }
 .contact-method-arrow {
   margin-inline-start: auto;
   color: #a58b43;
-  font: 14px var(--latin);
+  font: 15px var(--latin);
 }
 .contact-note {
   display: flex;
   align-items: center;
   gap: 12px;
   color: #727a75;
-  font-size: 11px;
+  font-size: 12px;
   margin-top: 32px;
 }
 .contact-note-icon {
@@ -806,7 +806,7 @@ select {
   display: grid;
   place-items: center;
   color: #a58b43;
-  font: 14px var(--latin);
+  font: 15px var(--latin);
 }
 .quote-form {
   padding: 36px 38px 30px;
@@ -822,16 +822,16 @@ select {
 }
 .form-overline {
   color: #91804c;
-  font-size: 10px;
+  font-size: 11px;
 }
 .form-heading h3 {
-  font-size: 25px;
+  font-size: 28px;
   font-weight: 600;
   margin: 2px 0 0;
 }
 .form-step {
   direction: ltr;
-  font: 9px var(--latin);
+  font: 10px var(--latin);
   color: #a0a49e;
 }
 .form-step i {
@@ -844,7 +844,7 @@ select {
 }
 .quote-form label {
   display: block;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 500;
   margin: 15px 0 6px;
 }
@@ -853,7 +853,7 @@ select {
 }
 .quote-form .optional {
   color: #999f99;
-  font-size: 9px;
+  font-size: 10px;
   margin-inline-start: 5px;
 }
 .quote-form input,
@@ -864,7 +864,7 @@ select {
   background: #fff;
   color: #242b29;
   padding: 11px 12px;
-  font-size: 11px;
+  font-size: 12px;
   border-radius: 0;
   outline: 0;
   transition: border-color 0.2s;
@@ -903,7 +903,7 @@ select {
   transform: none;
 }
 .form-privacy {
-  font-size: 9px;
+  font-size: 10px;
   color: #909691;
   margin: 9px 0 0;
   text-align: center;
@@ -912,7 +912,7 @@ select {
   min-height: 0;
   margin: 0;
   color: #577a5b;
-  font-size: 11px;
+  font-size: 12px;
   text-align: center;
 }
 .form-status:not(:empty) {
@@ -946,11 +946,11 @@ select {
   border-color: #414443;
 }
 .footer-main > p {
-  font-size: 12px;
+  font-size: 13px;
   color: #aab0ab;
 }
 .footer-up {
-  font-size: 11px;
+  font-size: 12px;
   color: #b6bdb7;
 }
 .footer-up span {
@@ -963,7 +963,7 @@ select {
   align-items: center;
   justify-content: space-between;
   color: #868f89;
-  font-size: 9px;
+  font-size: 10px;
 }
 .mobile-contact {
   display: none;
@@ -1009,10 +1009,10 @@ select {
   }
   .topline {
     height: 34px;
-    font-size: 9px;
+    font-size: 10px;
   }
   .topline-inner > a {
-    font-size: 9px;
+    font-size: 10px;
   }
   .site-header {
     height: 72px;
@@ -1026,10 +1026,10 @@ select {
     height: 44px;
   }
   .brand-copy strong {
-    font-size: 14px;
+    font-size: 15px;
   }
   .brand-copy small {
-    font-size: 9px;
+    font-size: 10px;
   }
   .menu-toggle {
     display: flex;
@@ -1096,11 +1096,11 @@ select {
     padding-bottom: 38px;
   }
   .hero h1 {
-    font-size: clamp(43px, 11vw, 64px);
+    font-size: clamp(47px, 12.1vw, 70px);
     margin-top: 23px;
   }
   .hero-lead {
-    font-size: 13px;
+    font-size: 14px;
     max-width: 380px;
   }
   .hero-actions {
@@ -1113,12 +1113,12 @@ select {
     gap: 15px;
   }
   .hero-link {
-    font-size: 11px;
+    font-size: 12px;
   }
   .hero-caption {
     bottom: 24px;
     right: 20px;
-    font-size: 9px;
+    font-size: 10px;
   }
   .hero-index {
     bottom: 24px;
@@ -1137,7 +1137,7 @@ select {
     border-bottom: 1px solid rgba(25, 29, 25, 0.2);
   }
   .principles-inner > div {
-    font-size: 9px;
+    font-size: 10px;
   }
   .section-pad {
     padding-block: 78px;
@@ -1153,18 +1153,18 @@ select {
   .section-heading h2,
   .quality h2,
   .contact h2 {
-    font-size: clamp(39px, 9vw, 53px);
+    font-size: clamp(43px, 9.9vw, 58px);
   }
   .about-copy {
     padding-top: 6px;
     max-width: 520px;
   }
   .about-copy p {
-    font-size: 13px;
+    font-size: 14px;
   }
   .about-foot {
     margin-top: 38px;
-    font-size: 10px;
+    font-size: 11px;
   }
   .section-heading {
     display: block;
@@ -1173,7 +1173,7 @@ select {
   .section-heading > p {
     margin-top: 20px;
     max-width: 500px;
-    font-size: 12px;
+    font-size: 13px;
   }
   .services-list {
     margin-top: 27px;
@@ -1187,7 +1187,7 @@ select {
     padding-inline: 6px;
   }
   .service-no {
-    font-size: 9px;
+    font-size: 10px;
     padding-top: 27px;
   }
   .service-icon {
@@ -1199,14 +1199,14 @@ select {
     height: 29px;
   }
   .service-card h3 {
-    font-size: 15px;
+    font-size: 17px;
   }
   .service-card p {
-    font-size: 10px;
+    font-size: 11px;
     line-height: 1.7;
   }
   .service-arrow {
-    font-size: 14px;
+    font-size: 15px;
   }
   .projects-heading {
     margin-bottom: 26px;
@@ -1232,17 +1232,17 @@ select {
     padding-bottom: 11px;
   }
   .project-meta h3 {
-    font-size: 13px;
+    font-size: 14px;
   }
   .project-meta > div > span {
-    font-size: 8px;
+    font-size: 9px;
   }
   .project-mark {
     width: 27px;
     height: 27px;
   }
   .project-disclaimer {
-    font-size: 9px;
+    font-size: 10px;
   }
   .quality-layout {
     grid-template-columns: 1fr;
@@ -1255,7 +1255,7 @@ select {
     margin-top: 14px;
   }
   .quality-copy > p {
-    font-size: 12px;
+    font-size: 13px;
   }
   .quality-points {
     padding-top: 0;
@@ -1266,14 +1266,14 @@ select {
     gap: 12px;
   }
   .quality-points article > span:first-child {
-    font-size: 9px;
+    font-size: 10px;
     padding-top: 26px;
   }
   .quality-points h3 {
-    font-size: 13px;
+    font-size: 14px;
   }
   .quality-points p {
-    font-size: 10px;
+    font-size: 11px;
   }
   .quality-orbit.orbit-one {
     left: -400px;
@@ -1289,7 +1289,7 @@ select {
     margin-top: 30px;
   }
   .contact-copy > p {
-    font-size: 12px;
+    font-size: 13px;
   }
   .contact-note {
     margin-top: 22px;
@@ -1298,18 +1298,18 @@ select {
     padding: 27px 23px 24px;
   }
   .form-heading h3 {
-    font-size: 22px;
+    font-size: 24px;
   }
   .form-row {
     gap: 10px;
   }
   .quote-form label {
-    font-size: 10px;
+    font-size: 11px;
   }
   .quote-form input,
   .quote-form select,
   .quote-form textarea {
-    font-size: 10px;
+    font-size: 11px;
     padding: 10px;
   }
   .site-footer {
@@ -1323,12 +1323,12 @@ select {
     padding-block: 21px;
   }
   .footer-main > p {
-    font-size: 10px;
+    font-size: 11px;
     text-align: left;
   }
   .footer-up {
     grid-column: 1/-1;
-    font-size: 10px;
+    font-size: 11px;
   }
   .footer-bottom {
     min-height: 54px;
@@ -1336,7 +1336,7 @@ select {
     justify-content: center;
     flex-direction: column;
     gap: 2px;
-    font-size: 8px;
+    font-size: 9px;
   }
   .mobile-contact {
     display: block;
@@ -1357,11 +1357,11 @@ select {
     min-height: 42px;
     background: var(--gold);
     color: #171b18;
-    font-size: 12px;
+    font-size: 13px;
     font-weight: 600;
   }
   .mobile-contact a span {
-    font: 15px var(--latin);
+    font: 17px var(--latin);
   }
 }
 @media (max-width: 380px) {
@@ -1369,7 +1369,7 @@ select {
     width: calc(100% - 32px);
   }
   .hero h1 {
-    font-size: 42px;
+    font-size: 46px;
   }
   .hero-actions {
     gap: 12px;
@@ -1377,10 +1377,10 @@ select {
   .button {
     gap: 10px;
     padding-inline: 12px;
-    font-size: 11px;
+    font-size: 12px;
   }
   .hero-link {
-    font-size: 10px;
+    font-size: 11px;
   }
   .service-card {
     grid-template-columns: 27px 42px 1fr 17px;
@@ -1391,10 +1391,10 @@ select {
     height: 40px;
   }
   .service-card h3 {
-    font-size: 13px;
+    font-size: 14px;
   }
   .service-card p {
-    font-size: 9px;
+    font-size: 10px;
   }
   .project-card:not(.project-card-large) .project-image {
     height: 160px;
