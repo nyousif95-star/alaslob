@@ -65,10 +65,6 @@ select {
   margin-inline-start: auto;
   color: #eee7d3;
 }
-.topline-inner > a span {
-  color: var(--gold-light);
-  margin-inline-start: 8px;
-}
 .site-header {
   height: 86px;
   background: var(--paper);
@@ -139,10 +135,6 @@ select {
   background: var(--ink);
   color: white !important;
   font-size: 13px;
-}
-.nav-cta span {
-  color: var(--gold-light);
-  font: 15px var(--latin);
 }
 .menu-toggle {
   display: none;
@@ -267,25 +259,12 @@ select {
 .button-gold:hover {
   background: var(--gold-light);
 }
-.button-gold > span,
-.button-outline > span {
-  font: 17px var(--latin);
-}
 .hero-link {
   display: flex;
   align-items: center;
   gap: 10px;
   color: #e3e5e1;
   font-size: 13px;
-}
-.play-icon {
-  width: 26px;
-  height: 26px;
-  border: 1px solid rgba(255, 255, 255, 0.4);
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  font: 13px var(--latin);
 }
 .hero-caption {
   position: absolute;
@@ -413,10 +392,6 @@ select {
   font-size: 13px;
   font-weight: 600;
 }
-.text-link span {
-  color: #a88e43;
-  font: 15px var(--latin);
-}
 .about-foot {
   border-top: 1px solid var(--line);
   margin-top: 67px;
@@ -465,7 +440,7 @@ select {
 }
 .service-card {
   display: grid;
-  grid-template-columns: 68px 74px 1fr 30px;
+  grid-template-columns: 68px 74px 1fr;
   align-items: center;
   min-height: 112px;
   border-bottom: 1px solid #d0d2cb;
@@ -510,14 +485,6 @@ select {
   font-size: 13px;
   color: #707772;
   margin: 0;
-}
-.service-arrow {
-  font: 19px var(--latin);
-  color: #a88d41;
-  transition: transform 0.2s;
-}
-.service-card:hover .service-arrow {
-  transform: translate(-3px, 3px);
 }
 .services-note {
   display: flex;
@@ -595,15 +562,6 @@ select {
   font-size: 18px;
   font-weight: 500;
   margin: 4px 0 0;
-}
-.project-mark {
-  width: 31px;
-  height: 31px;
-  display: grid;
-  place-items: center;
-  border: 1px solid #d3d3cc;
-  color: #9f8844;
-  font: 15px var(--latin);
 }
 .project-disclaimer {
   margin: 20px 0 0;
@@ -786,11 +744,6 @@ select {
   color: #252c2a;
   font: 600 13px var(--latin);
 }
-.contact-method-arrow {
-  margin-inline-start: auto;
-  color: #a58b43;
-  font: 15px var(--latin);
-}
 .contact-note {
   display: flex;
   align-items: center;
@@ -798,15 +751,6 @@ select {
   color: #727a75;
   font-size: 12px;
   margin-top: 32px;
-}
-.contact-note-icon {
-  width: 32px;
-  height: 32px;
-  border: 1px solid #c9c9c1;
-  display: grid;
-  place-items: center;
-  color: #a58b43;
-  font: 15px var(--latin);
 }
 .quote-form {
   padding: 36px 38px 30px;
@@ -952,10 +896,6 @@ select {
 .footer-up {
   font-size: 12px;
   color: #b6bdb7;
-}
-.footer-up span {
-  color: var(--gold-light);
-  margin-inline-start: 7px;
 }
 .footer-bottom {
   min-height: 58px;
@@ -1179,7 +1119,7 @@ select {
     margin-top: 27px;
   }
   .service-card {
-    grid-template-columns: 35px 50px 1fr 20px;
+    grid-template-columns: 35px 50px 1fr;
     min-height: 108px;
     gap: 10px;
   }
@@ -1204,9 +1144,6 @@ select {
   .service-card p {
     font-size: 11px;
     line-height: 1.7;
-  }
-  .service-arrow {
-    font-size: 15px;
   }
   .projects-heading {
     margin-bottom: 26px;
@@ -1236,10 +1173,6 @@ select {
   }
   .project-meta > div > span {
     font-size: 9px;
-  }
-  .project-mark {
-    width: 27px;
-    height: 27px;
   }
   .project-disclaimer {
     font-size: 10px;
@@ -1360,9 +1293,6 @@ select {
     font-size: 13px;
     font-weight: 600;
   }
-  .mobile-contact a span {
-    font: 17px var(--latin);
-  }
 }
 @media (max-width: 380px) {
   .container {
@@ -1383,7 +1313,7 @@ select {
     font-size: 11px;
   }
   .service-card {
-    grid-template-columns: 27px 42px 1fr 17px;
+    grid-template-columns: 27px 42px 1fr;
     gap: 8px;
   }
   .service-icon {
